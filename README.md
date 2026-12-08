@@ -13,6 +13,7 @@ Use them with Claude Code, Codex, or another agent that supports skills.
 | Reach buyers, partners, or executives | [Decision-Maker Outreach](./decision-maker-outreach) |
 | Attract customers and partners with little upfront cash | [Bootstrap Growth](./bootstrap-growth) |
 | Find a role or consulting opportunity by proving your value | [High-Leverage Job Hunt](./high-leverage-job-hunt) |
+| Research a question for a decision, or check research someone else did | [Research Playbook](./research-playbook) |
 
 ### [Investor Warm Intros](./investor-warm-intros)
 
@@ -88,6 +89,23 @@ Distilled from [my original post on X](https://x.com/PaulKlayVC/status/210135673
 
 Start at the stage you need. The skill asks for your context, researches the companies, and produces the relevant artifacts.
 
+### [Research Playbook](./research-playbook)
+
+Do research that helps someone make a decision, or check a report that claims to. Your agent starts from the decision, picks a question worth answering, fixes the method before seeing results, checks sources and citations, and tries to break its own conclusion.
+
+Built on [my article on how to become dangerously good at research](https://x.com/paulklayvc/status/2130079456899252582): 16 rules on defining the problem, evaluating sources, testing conclusions, communicating findings, and using AI without fooling yourself.
+
+**What you get:**
+
+- **Decision brief and research question** — who will use the research, what they will decide, and a question with several plausible answers.
+- **Prioritized plan** — sub-questions ranked by their effect on the outcome, with criteria and metrics fixed in advance.
+- **Source ledger** — each source checked by lateral reading, traced to its origin so repeated figures are not counted as independent confirmation.
+- **Stress tests** — failures studied alongside successes, alternative explanations, and the switching value: how far a key assumption must move before the recommendation changes.
+- **Report** — claim, evidence, and analysis, with chart titles that state the conclusion.
+- **Critique and citation check** — a review by a different model, plus citation recall and precision for the claims that carry the conclusion.
+
+Ask for a full research report, or just one part: a research question, a source check, or a review of someone else's report.
+
 ## Get started
 
 Just send this to Claude Code, Codex, or another agent with terminal access:
@@ -128,6 +146,10 @@ npx skills add paulklayvc/skills --skill high-leverage-job-hunt
 npx skills add paulklayvc/skills --skill bootstrap-growth
 ```
 
+```bash
+npx skills add paulklayvc/skills --skill research-playbook
+```
+
 ### Try it
 
 **Investor Warm Intros:**
@@ -151,6 +173,10 @@ Use investor-warm-intros to help me prepare for a seed round in six months. Star
 **High-Leverage Job Hunt:**
 
 > Use high-leverage-job-hunt to help me find companies where my experience is valuable. Start with my positioning, then build a scored target list and outreach kits for the strongest matches.
+
+**Research Playbook:**
+
+> Use research-playbook to research whether usage-based pricing improves retention for B2B SaaS. We decide next quarter whether to move off flat pricing. Start with the question and plan, then check the sources and report what would change your answer.
 
 Already have a call booked? Ask for a call plan. Already have interest? Ask for a pilot proposal.
 

@@ -24,6 +24,13 @@
       "skills": [
         "high-leverage-job-hunt"
       ]
+    },
+    {
+      "title": "Research",
+      "description": "Do research that supports a decision, check sources and citations, and review research someone else did.",
+      "skills": [
+        "research-playbook"
+      ]
     }
   ]
 }
